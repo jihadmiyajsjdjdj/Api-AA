@@ -9,8 +9,8 @@ The bot stores data in bot_data.sqlite3 beside this script by default.
 
 # ============================= BOT CONFIG =============================
 # এখানে শুধু BotFather থেকে পাওয়া নতুন Bot Token এবং Owner Telegram ID বসাবেন।
-BOT_TOKEN = "8907299706:AAHj-B-baHNrI0TMARHIRYXraRVRa_HK0v0"
-OWNER_ID = 6995426618
+BOT_TOKEN = "8931539123:AAFJIZ2STzYJOi6c1GOA392T--IQtQ-EPbc"
+OWNER_ID = 8793632131
 # ======================================================================
 
 import os
